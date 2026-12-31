@@ -1,4 +1,0 @@
-<resources>
-    <!-- Only the window before Compose draws. All real theming is in core/designsystem. -->
-    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar" />
-</resources>
