@@ -1,0 +1,8 @@
+Download the real google-services.json from the Firebase console and put it next to this file.
+
+Register one Android app per environment, using these ids:
+  com.example.boilerplate.dev
+  com.example.boilerplate.staging
+  com.example.boilerplate
+
+The real file is ignored by git.
